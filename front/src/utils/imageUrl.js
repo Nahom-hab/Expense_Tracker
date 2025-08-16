@@ -1,0 +1,1 @@
+export const GetImage = (image) => `https://id.dukaintschool.com/api${image}`
