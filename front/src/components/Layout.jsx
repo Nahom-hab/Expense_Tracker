@@ -84,7 +84,7 @@ const Layout = ({ children }) => {
       </div>
 
       {/* Main Content */}
-      <div className="flex-1 flex flex-col md:ml-64 overflow-auto bg-gray-900 transition-all duration-300">
+      <div className="flex-1 flex flex-col overflow-auto bg-gray-900 transition-all duration-300">
         {/* Mobile Topbar */}
         <div className="md:hidden flex items-center p-4 border-b border-gray-700">
           <button
